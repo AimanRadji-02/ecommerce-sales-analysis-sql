@@ -1,0 +1,31 @@
+stock_code,description,category,unit_price
+HDC001,Ceramic Vase,Home Decor,16.95
+HDC002,Wall Clock,Home Decor,12.58
+HDC003,Photo Frame Set,Home Decor,9.3
+HDC004,Scented Candle,Home Decor,5.79
+HDC005,Throw Blanket,Home Decor,33.41
+HDC006,Wicker Basket,Home Decor,20.15
+KIT001,Stainless Steel Mug,Kitchen,13.03
+KIT002,Ceramic Dinner Set,Kitchen,28.04
+KIT003,Wooden Cutting Board,Kitchen,13.64
+KIT004,Glass Storage Jar,Kitchen,4.18
+KIT005,Non-Stick Frying Pan,Kitchen,18.59
+KIT006,Cutlery Set,Kitchen,21.1
+STA001,Notebook A5,Stationery,2.11
+STA002,Gel Pen Pack,Stationery,3.99
+STA003,Desk Organizer,Stationery,14.5
+STA004,Sticky Notes Set,Stationery,3.63
+STA005,Calendar Planner,Stationery,6.54
+TOY001,Wooden Puzzle,Toys & Gifts,12.3
+TOY002,Plush Teddy Bear,Toys & Gifts,19.71
+TOY003,Board Game,Toys & Gifts,15.13
+TOY004,Gift Wrap Set,Toys & Gifts,7.83
+TOY005,Mini Figurine Pack,Toys & Gifts,10.59
+FAS001,Cotton Tote Bag,Fashion Accessories,9.06
+FAS002,Wool Scarf,Fashion Accessories,14.49
+FAS003,Leather Wallet,Fashion Accessories,43.84
+FAS004,Beaded Bracelet,Fashion Accessories,6.36
+FAS005,Sunglasses,Fashion Accessories,11.85
+SEA001,Christmas Ornament,Seasonal,3.58
+SEA002,Easter Basket,Seasonal,12.78
+SEA003,Halloween Decoration,Seasonal,8.83
